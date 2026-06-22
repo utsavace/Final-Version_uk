@@ -1,0 +1,62 @@
+=======================================================
+🏆 TOP 15 PERFECT PERFORMING STOCKS (Highest Strategy ROI)
+=======================================================
+1. Symbol: GRSE | Company: Garden Reach Shipbuilders & Engineers Ltd. | Industry: Capital Goods | Trades: 15 | WinRate: 46.7% | Strategy ROI: 101.0% | Buy&Hold: 220.2% | Alpha: -119.2%
+2. Symbol: MAZDOCK | Company: Mazagoan Dock Shipbuilders Ltd. | Industry: Capital Goods | Trades: 9 | WinRate: 44.4% | Strategy ROI: 86.1% | Buy&Hold: 120.0% | Alpha: -33.9%
+3. Symbol: HFCL | Company: HFCL Ltd. | Industry: Telecommunication | Trades: 14 | WinRate: 42.9% | Strategy ROI: 81.1% | Buy&Hold: 147.9% | Alpha: -66.8%
+4. Symbol: HINDCOPPER | Company: Hindustan Copper Ltd. | Industry: Metals & Mining | Trades: 13 | WinRate: 46.2% | Strategy ROI: 75.5% | Buy&Hold: 88.3% | Alpha: -12.7%
+5. Symbol: NBCC | Company: NBCC (India) Ltd. | Industry: Construction | Trades: 12 | WinRate: 41.7% | Strategy ROI: 63.0% | Buy&Hold: 104.2% | Alpha: -41.2%
+6. Symbol: ACUTAAS | Company: Acutaas Chemicals Ltd. | Industry: Healthcare | Trades: 8 | WinRate: 75.0% | Strategy ROI: 63.0% | Buy&Hold: 467.3% | Alpha: -404.3%
+7. Symbol: HINDZINC | Company: Hindustan Zinc Ltd. | Industry: Metals & Mining | Trades: 16 | WinRate: 37.5% | Strategy ROI: 60.9% | Buy&Hold: 77.0% | Alpha: -16.1%
+8. Symbol: GVT&D | Company: GE Vernova T&D India Ltd. | Industry: Capital Goods | Trades: 6 | WinRate: 50.0% | Strategy ROI: 55.4% | Buy&Hold: 947.0% | Alpha: -891.6%
+9. Symbol: UCOBANK | Company: UCO Bank | Industry: Financial Services | Trades: 3 | WinRate: 66.7% | Strategy ROI: 49.3% | Buy&Hold: -31.1% | Alpha: 80.3%
+10. Symbol: OFSS | Company: Oracle Financial Services Software Ltd. | Industry: Information Technology | Trades: 10 | WinRate: 40.0% | Strategy ROI: 49.0% | Buy&Hold: 122.1% | Alpha: -73.2%
+11. Symbol: BHEL | Company: Bharat Heavy Electricals Ltd. | Industry: Capital Goods | Trades: 6 | WinRate: 83.3% | Strategy ROI: 45.5% | Buy&Hold: 109.1% | Alpha: -63.6%
+12. Symbol: ZENTEC | Company: Zen Technologies Ltd. | Industry: Capital Goods | Trades: 4 | WinRate: 100.0% | Strategy ROI: 44.6% | Buy&Hold: 152.8% | Alpha: -108.2%
+13. Symbol: SYRMA | Company: Syrma SGS Technology Ltd. | Industry: Capital Goods | Trades: 3 | WinRate: 66.7% | Strategy ROI: 41.9% | Buy&Hold: 102.3% | Alpha: -60.3%
+14. Symbol: PCBL | Company: PCBL Chemical Ltd. | Industry: Chemicals | Trades: 3 | WinRate: 66.7% | Strategy ROI: 41.8% | Buy&Hold: 21.1% | Alpha: 20.8%
+15. Symbol: MOTHERSON | Company: Samvardhana Motherson International Ltd. | Industry: Automobile and Auto Components | Trades: 11 | WinRate: 54.5% | Strategy ROI: 41.2% | Buy&Hold: 106.2% | Alpha: -65.0%
+
+=======================================================
+🔥 TOP 15 ALPHA PRODUCERS (Highest Outperformance vs Buy&Hold)
+=======================================================
+1. Symbol: UCOBANK | Company: UCO Bank | Trades: 3 | WinRate: 66.7% | Strategy ROI: 49.3% | Buy&Hold: -31.1% | Alpha: 80.3%
+2. Symbol: ABFRL | Company: Aditya Birla Fashion and Retail Ltd. | Trades: 2 | WinRate: 50.0% | Strategy ROI: 2.3% | Buy&Hold: -73.2% | Alpha: 75.4%
+3. Symbol: FIRSTCRY | Company: Brainbees Solutions Ltd. | Trades: 1 | WinRate: 100.0% | Strategy ROI: 6.5% | Buy&Hold: -68.2% | Alpha: 74.7%
+4. Symbol: CENTRALBK | Company: Central Bank of India | Trades: 4 | WinRate: 50.0% | Strategy ROI: 32.1% | Buy&Hold: -34.8% | Alpha: 66.9%
+5. Symbol: ZEEL | Company: Zee Entertainment Enterprises Ltd. | Trades: 4 | WinRate: 50.0% | Strategy ROI: 2.2% | Buy&Hold: -60.2% | Alpha: 62.4%
+6. Symbol: TEJASNET | Company: Tejas Networks Ltd. | Trades: 8 | WinRate: 62.5% | Strategy ROI: 30.9% | Buy&Hold: -27.6% | Alpha: 58.4%
+7. Symbol: COHANCE | Company: Cohance Lifesciences Ltd. | Trades: 6 | WinRate: 50.0% | Strategy ROI: 13.6% | Buy&Hold: -43.7% | Alpha: 57.3%
+8. Symbol: IOB | Company: Indian Overseas Bank | Trades: 4 | WinRate: 50.0% | Strategy ROI: 37.3% | Buy&Hold: -19.5% | Alpha: 56.8%
+9. Symbol: CYIENT | Company: Cyient Ltd. | Trades: 4 | WinRate: 0.0% | Strategy ROI: -6.0% | Buy&Hold: -62.7% | Alpha: 56.6%
+10. Symbol: RITES | Company: RITES Ltd. | Trades: 10 | WinRate: 60.0% | Strategy ROI: 39.8% | Buy&Hold: -15.2% | Alpha: 55.0%
+11. Symbol: BATAINDIA | Company: Bata India Ltd. | Trades: 1 | WinRate: 100.0% | Strategy ROI: 0.5% | Buy&Hold: -54.5% | Alpha: 55.0%
+12. Symbol: TMPV | Company: Tata Motors Passenger Vehicles Ltd. | Trades: 0 | WinRate: 0.0% | Strategy ROI: 0.0% | Buy&Hold: -54.5% | Alpha: 54.5%
+13. Symbol: BSOFT | Company: Birlasoft Ltd. | Trades: 1 | WinRate: 0.0% | Strategy ROI: -3.0% | Buy&Hold: -53.5% | Alpha: 50.5%
+14. Symbol: CONCOR | Company: Container Corporation of India Ltd. | Trades: 1 | WinRate: 100.0% | Strategy ROI: 4.2% | Buy&Hold: -45.2% | Alpha: 49.4%
+15. Symbol: KPITTECH | Company: KPIT Technologies Ltd. | Trades: 0 | WinRate: 0.0% | Strategy ROI: 0.0% | Buy&Hold: -49.0% | Alpha: 49.0%
+
+=======================================================
+📉 WORST 10 STOCKS (Typical stop-loss whipsaw)
+=======================================================
+1. Symbol: LATENTVIEW | Company: Latent View Analytics Ltd. | Trades: 15 | Strategy ROI: -29.3% | Buy&Hold: -34.3%
+2. Symbol: TATACHEM | Company: Tata Chemicals Ltd. | Trades: 11 | Strategy ROI: -26.4% | Buy&Hold: -34.8%
+3. Symbol: SONATSOFTW | Company: Sonata Software Ltd. | Trades: 4 | Strategy ROI: -25.7% | Buy&Hold: -58.9%
+4. Symbol: POLYCAB | Company: Polycab India Ltd. | Trades: 8 | Strategy ROI: -23.9% | Buy&Hold: 84.5%
+5. Symbol: TATACOMM | Company: Tata Communications Ltd. | Trades: 16 | Strategy ROI: -23.8% | Buy&Hold: 12.6%
+6. Symbol: GABRIEL | Company: Gabriel India Ltd. | Trades: 10 | Strategy ROI: -22.0% | Buy&Hold: 197.3%
+7. Symbol: UNIONBANK | Company: Union Bank of India | Trades: 9 | Strategy ROI: -22.0% | Buy&Hold: 45.6%
+8. Symbol: GRAPHITE | Company: Graphite India Ltd. | Trades: 14 | Strategy ROI: -21.9% | Buy&Hold: 15.9%
+9. Symbol: CHENNPETRO | Company: Chennai Petroleum Corporation Ltd. | Trades: 11 | Strategy ROI: -21.5% | Buy&Hold: 55.9%
+10. Symbol: ADANIGREEN | Company: Adani Green Energy Ltd. | Trades: 9 | Strategy ROI: -21.2% | Buy&Hold: -6.0%
+
+=======================================================
+📊 GLOBAL STRATEGY ANALYSIS & STATS summary
+=======================================================
+- Screened Stocks in Nifty 500: 500
+- Stocks with active trading signals: 420
+- Average trades executed per stock: 5.4
+- Profitable stocks with strategy (> 0% ROI): 191 (45.5%)
+- Alpha outperforming stocks (> Buy-and-Hold): 111 (26.4%)
+- Overall Average Strategy ROI: 2.03%
+- Overall Average Buy-and-Hold ROI: 47.79%

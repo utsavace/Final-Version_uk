@@ -1,0 +1,1397 @@
+{
+  "summary": {
+    "totalTradesCount": 85,
+    "winsCount": 43,
+    "lossesCount": 42,
+    "winRatePct": 50.588235294117645,
+    "totalWinAmt": 40067.5792905368,
+    "totalLossAmt": 22987.448883857,
+    "netPL": 17080.1304066798,
+    "totalCapitalAllocated": 1700000,
+    "netROI": 1.0047135533341058
+  },
+  "trades": [
+    {
+      "symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-01-01",
+      "entryPrice": 2323,
+      "exitDate": "2026-01-29",
+      "exitPrice": 2352.60009765625,
+      "profitPct": 0.012742185818445976,
+      "profitRs": 254.8437163689195,
+      "isOpen": false
+    },
+    {
+      "symbol": "NTPC.NS",
+      "name": "NTPC Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-01-01",
+      "entryPrice": 336.29998779296875,
+      "exitDate": "2026-04-06",
+      "exitPrice": 366.1000061035156,
+      "profitPct": 0.08861141656922154,
+      "profitRs": 1772.228331384431,
+      "isOpen": false
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        10
+      ],
+      "entryDate": "2026-01-01",
+      "entryPrice": 7111.5,
+      "exitDate": "2026-01-19",
+      "exitPrice": 7133,
+      "profitPct": 0.0030232721648034873,
+      "profitRs": 60.46544329606974,
+      "isOpen": false
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        10,
+        13
+      ],
+      "entryDate": "2026-01-02",
+      "entryPrice": 1001.5999755859375,
+      "exitDate": "2026-01-05",
+      "exitPrice": 977.5,
+      "profitPct": -0.024061477808881713,
+      "profitRs": -481.22955617763427,
+      "isOpen": false
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "name": "JSW Steel Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        13,
+        20
+      ],
+      "entryDate": "2026-01-02",
+      "entryPrice": 1180.699951171875,
+      "exitDate": "2026-03-11",
+      "exitPrice": 1178.800048828125,
+      "profitPct": -0.001609132228610917,
+      "profitRs": -32.18264457221834,
+      "isOpen": false
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-01-06",
+      "entryPrice": 1411.199951171875,
+      "exitDate": "2026-01-19",
+      "exitPrice": 1380.5999755859375,
+      "profitPct": -0.021683656919437223,
+      "profitRs": -433.67313838874446,
+      "isOpen": false
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-01-07",
+      "entryPrice": 3295.60009765625,
+      "exitDate": "2026-01-08",
+      "exitPrice": 3203.89990234375,
+      "profitPct": -0.027825037199663553,
+      "profitRs": -556.500743993271,
+      "isOpen": false
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "name": "HCL Technologies Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        50
+      ],
+      "entryDate": "2026-01-09",
+      "entryPrice": 1661.4000244140625,
+      "exitDate": "2026-02-03",
+      "exitPrice": 1695.300048828125,
+      "profitPct": 0.020404492545988893,
+      "profitRs": 408.08985091977786,
+      "isOpen": false
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-01-13",
+      "entryPrice": 3268,
+      "exitDate": "2026-01-14",
+      "exitPrice": 3192.5,
+      "profitPct": -0.02310281517747858,
+      "profitRs": -462.05630354957157,
+      "isOpen": false
+    },
+    {
+      "symbol": "ULTRACEMCO.NS",
+      "name": "UltraTech Cement Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        20,
+        100
+      ],
+      "entryDate": "2026-01-14",
+      "entryPrice": 12255,
+      "exitDate": "2026-03-02",
+      "exitPrice": 12521,
+      "profitPct": 0.021705426356589147,
+      "profitRs": 434.1085271317829,
+      "isOpen": false
+    },
+    {
+      "symbol": "ONGC.NS",
+      "name": "Oil & Natural Gas Corp Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-01-14",
+      "entryPrice": 248.22999572753906,
+      "exitDate": "2026-05-27",
+      "exitPrice": 274.04998779296875,
+      "profitPct": 0.10401640619520493,
+      "profitRs": 2080.3281239040984,
+      "isOpen": false
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-01-16",
+      "entryPrice": 1689.800048828125,
+      "exitDate": "2026-02-02",
+      "exitPrice": 1629.4000244140625,
+      "profitPct": -0.03574388842984699,
+      "profitRs": -714.8777685969399,
+      "isOpen": false
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "name": "Grasim Industries Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        13,
+        50
+      ],
+      "entryDate": "2026-01-28",
+      "entryPrice": 2839.10009765625,
+      "exitDate": "2026-02-20",
+      "exitPrice": 2832.800048828125,
+      "profitPct": -0.0022190301896456033,
+      "profitRs": -44.38060379291207,
+      "isOpen": false
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "name": "Bajaj Auto Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        10,
+        13
+      ],
+      "entryDate": "2026-01-29",
+      "entryPrice": 9512,
+      "exitDate": "2026-03-04",
+      "exitPrice": 9652.5,
+      "profitPct": 0.014770815811606391,
+      "profitRs": 295.4163162321278,
+      "isOpen": false
+    },
+    {
+      "symbol": "BPCL.NS",
+      "name": "Bharat Petroleum Corp Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        20,
+        50
+      ],
+      "entryDate": "2026-01-30",
+      "entryPrice": 364.5,
+      "exitDate": "2026-02-20",
+      "exitPrice": 366.29998779296875,
+      "profitPct": 0.004938238115140604,
+      "profitRs": 98.76476230281207,
+      "isOpen": false
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "name": "Adani Ports & SEZ Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        10
+      ],
+      "entryDate": "2026-02-02",
+      "entryPrice": 1403.0999755859375,
+      "exitDate": "2026-03-02",
+      "exitPrice": 1470.300048828125,
+      "profitPct": 0.04789400214630081,
+      "profitRs": 957.8800429260162,
+      "isOpen": false
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-02-03",
+      "entryPrice": 3225.300048828125,
+      "exitDate": "2026-02-04",
+      "exitPrice": 2999.10009765625,
+      "profitPct": -0.07013299468186289,
+      "profitRs": -1402.6598936372577,
+      "isOpen": false
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "name": "Power Grid Corp of India Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-02-03",
+      "entryPrice": 283.20001220703125,
+      "exitDate": "2026-05-18",
+      "exitPrice": 296.54998779296875,
+      "profitPct": 0.0471397422687189,
+      "profitRs": 942.794845374378,
+      "isOpen": false
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        10
+      ],
+      "entryDate": "2026-02-03",
+      "entryPrice": 7088.5,
+      "exitDate": "2026-03-12",
+      "exitPrice": 7574.5,
+      "profitPct": 0.06856175495520914,
+      "profitRs": 1371.2350991041828,
+      "isOpen": false
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-02-04",
+      "entryPrice": 1456.800048828125,
+      "exitDate": "2026-02-17",
+      "exitPrice": 1423,
+      "profitPct": -0.023201570356422174,
+      "profitRs": -464.0314071284435,
+      "isOpen": false
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-02-04",
+      "entryPrice": 1408.4000244140625,
+      "exitDate": "2026-02-19",
+      "exitPrice": 1388.800048828125,
+      "profitPct": -0.013916483418190575,
+      "profitRs": -278.3296683638115,
+      "isOpen": false
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        10,
+        13
+      ],
+      "entryDate": "2026-02-05",
+      "entryPrice": 949.7000122070312,
+      "exitDate": "2026-02-10",
+      "exitPrice": 932.4000244140625,
+      "profitPct": -0.018216265737182505,
+      "profitRs": -364.3253147436501,
+      "isOpen": false
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "name": "Bajaj Finance Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-02-05",
+      "entryPrice": 964.75,
+      "exitDate": "2026-02-27",
+      "exitPrice": 995.9000244140625,
+      "profitPct": 0.032288182859873026,
+      "profitRs": 645.7636571974605,
+      "isOpen": false
+    },
+    {
+      "symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-02-05",
+      "entryPrice": 3572,
+      "exitDate": "2026-02-16",
+      "exitPrice": 3509.699951171875,
+      "profitPct": -0.017441223076182812,
+      "profitRs": -348.8244615236562,
+      "isOpen": false
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-02-06",
+      "entryPrice": 2424.199951171875,
+      "exitDate": "2026-02-13",
+      "exitPrice": 2305.199951171875,
+      "profitPct": -0.049088360035018805,
+      "profitRs": -981.7672007003761,
+      "isOpen": false
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "name": "Sun Pharmaceutical Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        9,
+        20
+      ],
+      "entryDate": "2026-02-09",
+      "entryPrice": 1704.5999755859375,
+      "exitDate": "2026-04-01",
+      "exitPrice": 1728.5,
+      "profitPct": 0.014020899188296146,
+      "profitRs": 280.41798376592294,
+      "isOpen": false
+    },
+    {
+      "symbol": "ITC.NS",
+      "name": "ITC Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-02-17",
+      "entryPrice": 325.45001220703125,
+      "exitDate": "2026-02-25",
+      "exitPrice": 319.75,
+      "profitPct": -0.017514247943568224,
+      "profitRs": -350.2849588713645,
+      "isOpen": false
+    },
+    {
+      "symbol": "BPCL.NS",
+      "name": "Bharat Petroleum Corp Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        20,
+        50
+      ],
+      "entryDate": "2026-02-25",
+      "entryPrice": 381.04998779296875,
+      "exitDate": "2026-03-04",
+      "exitPrice": 356.3999938964844,
+      "profitPct": -0.06468965932594953,
+      "profitRs": -1293.7931865189905,
+      "isOpen": false
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-02-26",
+      "entryPrice": 2383.300048828125,
+      "exitDate": "2026-02-27",
+      "exitPrice": 2338.10009765625,
+      "profitPct": -0.018965279337824013,
+      "profitRs": -379.3055867564803,
+      "isOpen": false
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-03-09",
+      "entryPrice": 1424,
+      "exitDate": "2026-03-11",
+      "exitPrice": 1390.199951171875,
+      "profitPct": -0.0237359893455934,
+      "profitRs": -474.719786911868,
+      "isOpen": false
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-03-18",
+      "entryPrice": 1408.0999755859375,
+      "exitDate": "2026-03-19",
+      "exitPrice": 1384.800048828125,
+      "profitPct": -0.01654706850493123,
+      "profitRs": -330.9413700986246,
+      "isOpen": false
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-03-20",
+      "entryPrice": 1414.4000244140625,
+      "exitDate": "2026-03-27",
+      "exitPrice": 1348.0999755859375,
+      "profitPct": -0.046875033713033795,
+      "profitRs": -937.5006742606759,
+      "isOpen": false
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-03-25",
+      "entryPrice": 1279.0999755859375,
+      "exitDate": "2026-03-30",
+      "exitPrice": 1250.5999755859375,
+      "profitPct": -0.02228129195839016,
+      "profitRs": -445.62583916780324,
+      "isOpen": false
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-04-01",
+      "entryPrice": 1275.699951171875,
+      "exitDate": "2026-04-22",
+      "exitPrice": 1268.5999755859375,
+      "profitPct": -0.005565552918157101,
+      "profitRs": -111.31105836314202,
+      "isOpen": false
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "name": "Hindalco Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        100
+      ],
+      "entryDate": "2026-04-01",
+      "entryPrice": 904.5999755859375,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1010,
+      "profitPct": 0.11651561713318821,
+      "profitRs": 2330.3123426637644,
+      "isOpen": true
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-04-02",
+      "entryPrice": 2450.699951171875,
+      "exitDate": "2026-04-24",
+      "exitPrice": 2396.89990234375,
+      "profitPct": -0.02195293177461358,
+      "profitRs": -439.0586354922716,
+      "isOpen": false
+    },
+    {
+      "symbol": "TATASTEEL.NS",
+      "name": "Tata Steel Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-04-06",
+      "entryPrice": 196.10000610351562,
+      "exitDate": "2026-06-08",
+      "exitPrice": 202.72000122070312,
+      "profitPct": 0.033758260638161286,
+      "profitRs": 675.1652127632257,
+      "isOpen": false
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "name": "Adani Ports & SEZ Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        10
+      ],
+      "entryDate": "2026-04-06",
+      "entryPrice": 1387.0999755859375,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1835.300048828125,
+      "profitPct": 0.32312023727983935,
+      "profitRs": 6462.404745596787,
+      "isOpen": true
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "name": "Wipro Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-04-06",
+      "entryPrice": 197.2899932861328,
+      "exitDate": "2026-04-29",
+      "exitPrice": 200.67999267578125,
+      "profitPct": 0.01718282480111329,
+      "profitRs": 343.6564960222658,
+      "isOpen": false
+    },
+    {
+      "symbol": "NTPC.NS",
+      "name": "NTPC Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-04-07",
+      "entryPrice": 368.8500061035156,
+      "exitDate": "2026-06-01",
+      "exitPrice": 378.70001220703125,
+      "profitPct": 0.02670463858078744,
+      "profitRs": 534.0927716157488,
+      "isOpen": false
+    },
+    {
+      "symbol": "ITC.NS",
+      "name": "ITC Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-04-08",
+      "entryPrice": 302.45001220703125,
+      "exitDate": "2026-05-08",
+      "exitPrice": 307.45001220703125,
+      "profitPct": 0.016531657458084114,
+      "profitRs": 330.6331491616823,
+      "isOpen": false
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "name": "Axis Bank Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        9,
+        200
+      ],
+      "entryDate": "2026-04-08",
+      "entryPrice": 1333,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1357.9000244140625,
+      "profitPct": 0.018679688232605025,
+      "profitRs": 373.5937646521005,
+      "isOpen": true
+    },
+    {
+      "symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-04-08",
+      "entryPrice": 3210.10009765625,
+      "exitDate": "2026-04-23",
+      "exitPrice": 3047.699951171875,
+      "profitPct": -0.05059036838226515,
+      "profitRs": -1011.807367645303,
+      "isOpen": false
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "name": "Eicher Motors Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        200
+      ],
+      "entryDate": "2026-04-08",
+      "entryPrice": 7131,
+      "exitDate": "2026-06-19",
+      "exitPrice": 7611,
+      "profitPct": 0.06731173748422381,
+      "profitRs": 1346.2347496844761,
+      "isOpen": true
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-04-09",
+      "entryPrice": 1281.300048828125,
+      "exitDate": "2026-04-28",
+      "exitPrice": 1292,
+      "profitPct": 0.008350855197157885,
+      "profitRs": 167.01710394315768,
+      "isOpen": false
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-04-09",
+      "entryPrice": 2133.199951171875,
+      "exitDate": "2026-05-13",
+      "exitPrice": 2267.300048828125,
+      "profitPct": 0.06286335117464352,
+      "profitRs": 1257.2670234928703,
+      "isOpen": false
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "name": "Bajaj Finance Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-04-09",
+      "entryPrice": 903.25,
+      "exitDate": "2026-05-12",
+      "exitPrice": 904.2000122070312,
+      "profitPct": 0.001051771056774149,
+      "profitRs": 21.035421135482977,
+      "isOpen": false
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "name": "Maruti Suzuki India Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        13
+      ],
+      "entryDate": "2026-04-09",
+      "entryPrice": 13589,
+      "exitDate": "2026-04-24",
+      "exitPrice": 13048,
+      "profitPct": -0.03981161233350504,
+      "profitRs": -796.2322466701008,
+      "isOpen": false
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "name": "Bajaj Auto Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        10,
+        13
+      ],
+      "entryDate": "2026-04-09",
+      "entryPrice": 9517,
+      "exitDate": "2026-04-28",
+      "exitPrice": 9495.5,
+      "profitPct": -0.0022591152674162024,
+      "profitRs": -45.18230534832405,
+      "isOpen": false
+    },
+    {
+      "symbol": "LT.NS",
+      "name": "Larsen & Toubro Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        200
+      ],
+      "entryDate": "2026-04-10",
+      "entryPrice": 3959.89990234375,
+      "exitDate": "2026-06-19",
+      "exitPrice": 4209.39990234375,
+      "profitPct": 0.06300664313568335,
+      "profitRs": 1260.132862713667,
+      "isOpen": true
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        10
+      ],
+      "entryDate": "2026-04-10",
+      "entryPrice": 7511.5,
+      "exitDate": "2026-06-02",
+      "exitPrice": 8089.5,
+      "profitPct": 0.07694867869267123,
+      "profitRs": 1538.9735738534246,
+      "isOpen": false
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "name": "JSW Steel Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        13,
+        20
+      ],
+      "entryDate": "2026-04-13",
+      "entryPrice": 1204.199951171875,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1287.699951171875,
+      "profitPct": 0.06934064390115731,
+      "profitRs": 1386.8128780231461,
+      "isOpen": true
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "name": "Asian Paints Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-04-16",
+      "entryPrice": 2440.300048828125,
+      "exitDate": "2026-06-19",
+      "exitPrice": 2732.89990234375,
+      "profitPct": 0.11990322815267598,
+      "profitRs": 2398.0645630535196,
+      "isOpen": true
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-04-17",
+      "entryPrice": 1365,
+      "exitDate": "2026-04-24",
+      "exitPrice": 1327.800048828125,
+      "profitPct": -0.027252711481227106,
+      "profitRs": -545.0542296245421,
+      "isOpen": false
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        10,
+        13
+      ],
+      "entryDate": "2026-04-17",
+      "entryPrice": 799.9000244140625,
+      "exitDate": "2026-04-24",
+      "exitPrice": 784.8499755859375,
+      "profitPct": -0.01881491232501132,
+      "profitRs": -376.2982465002264,
+      "isOpen": false
+    },
+    {
+      "symbol": "INDUSINDBK.NS",
+      "name": "IndusInd Bank Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-04-22",
+      "entryPrice": 870.0999755859375,
+      "exitDate": "2026-06-19",
+      "exitPrice": 947.4500122070312,
+      "profitPct": 0.0888978724186323,
+      "profitRs": 1777.957448372646,
+      "isOpen": true
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-04-27",
+      "entryPrice": 1365.800048828125,
+      "exitDate": "2026-05-12",
+      "exitPrice": 1364,
+      "profitPct": -0.001317944621300509,
+      "profitRs": -26.35889242601018,
+      "isOpen": false
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "name": "Grasim Industries Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        13,
+        50
+      ],
+      "entryDate": "2026-04-27",
+      "entryPrice": 2778.199951171875,
+      "exitDate": "2026-06-19",
+      "exitPrice": 3149.5,
+      "profitPct": 0.1336477054761687,
+      "profitRs": 2672.954109523374,
+      "isOpen": true
+    },
+    {
+      "symbol": "CIPLA.NS",
+      "name": "Cipla Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-04-28",
+      "entryPrice": 1306.5,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1351.800048828125,
+      "profitPct": 0.034672827269900494,
+      "profitRs": 693.4565453980099,
+      "isOpen": true
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "name": "Sun Pharmaceutical Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        9,
+        20
+      ],
+      "entryDate": "2026-04-29",
+      "entryPrice": 1778.699951171875,
+      "exitDate": "2026-06-02",
+      "exitPrice": 1789.9000244140625,
+      "profitPct": 0.00629677491968697,
+      "profitRs": 125.9354983937394,
+      "isOpen": false
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "name": "Bajaj Auto Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        10,
+        13
+      ],
+      "entryDate": "2026-04-30",
+      "entryPrice": 9994,
+      "exitDate": "2026-06-02",
+      "exitPrice": 10281,
+      "profitPct": 0.02871723033820292,
+      "profitRs": 574.3446067640584,
+      "isOpen": false
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "name": "Maruti Suzuki India Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        13
+      ],
+      "entryDate": "2026-05-01",
+      "entryPrice": 13314,
+      "exitDate": "2026-05-12",
+      "exitPrice": 13172,
+      "profitPct": -0.010665464924140004,
+      "profitRs": -213.30929848280007,
+      "isOpen": false
+    },
+    {
+      "symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-05-05",
+      "entryPrice": 3210.800048828125,
+      "exitDate": "2026-05-13",
+      "exitPrice": 3111.800048828125,
+      "profitPct": -0.03083343668072166,
+      "profitRs": -616.6687336144332,
+      "isOpen": false
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "name": "Bharti Airtel Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-05-18",
+      "entryPrice": 1938.0999755859375,
+      "exitDate": "2026-05-27",
+      "exitPrice": 1852.199951171875,
+      "profitPct": -0.04432177157842062,
+      "profitRs": -886.4354315684124,
+      "isOpen": false
+    },
+    {
+      "symbol": "ITC.NS",
+      "name": "ITC Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-05-18",
+      "entryPrice": 310.1499938964844,
+      "exitDate": "2026-05-22",
+      "exitPrice": 301.70001220703125,
+      "profitPct": -0.02724482300739103,
+      "profitRs": -544.8964601478206,
+      "isOpen": false
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-05-19",
+      "entryPrice": 1196.9000244140625,
+      "exitDate": "2026-05-28",
+      "exitPrice": 1159.9000244140625,
+      "profitPct": -0.03091319178317604,
+      "profitRs": -618.2638356635208,
+      "isOpen": false
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "name": "Wipro Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-05-21",
+      "entryPrice": 199.74000549316406,
+      "exitDate": "2026-06-08",
+      "exitPrice": 181.75999450683594,
+      "profitPct": -0.09001707465630102,
+      "profitRs": -1800.3414931260204,
+      "isOpen": false
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-05-26",
+      "entryPrice": 1279.0999755859375,
+      "exitDate": "2026-06-01",
+      "exitPrice": 1239.699951171875,
+      "profitPct": -0.030802927969734273,
+      "profitRs": -616.0585593946854,
+      "isOpen": false
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "name": "Bajaj Finance Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-05-27",
+      "entryPrice": 931.1500244140625,
+      "exitDate": "2026-05-29",
+      "exitPrice": 908.25,
+      "profitPct": -0.024593270486646467,
+      "profitRs": -491.8654097329293,
+      "isOpen": false
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "name": "Maruti Suzuki India Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        13
+      ],
+      "entryDate": "2026-05-28",
+      "entryPrice": 13364,
+      "exitDate": "2026-05-29",
+      "exitPrice": 13127,
+      "profitPct": -0.01773421131397785,
+      "profitRs": -354.684226279557,
+      "isOpen": false
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-06-01",
+      "entryPrice": 1202.5,
+      "exitDate": "2026-06-09",
+      "exitPrice": 1180.300048828125,
+      "profitPct": -0.018461497856029106,
+      "profitRs": -369.2299571205821,
+      "isOpen": false
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-06-02",
+      "entryPrice": 2446.89990234375,
+      "exitDate": "2026-06-03",
+      "exitPrice": 2241.699951171875,
+      "profitPct": -0.08386119553780085,
+      "profitRs": -1677.223910756017,
+      "isOpen": false
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        10
+      ],
+      "entryDate": "2026-06-03",
+      "entryPrice": 8290.5,
+      "exitDate": "2026-06-19",
+      "exitPrice": 8489.5,
+      "profitPct": 0.02400337735962849,
+      "profitRs": 480.0675471925698,
+      "isOpen": true
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-06-09",
+      "entryPrice": 1275,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1346.5,
+      "profitPct": 0.05607843137254902,
+      "profitRs": 1121.5686274509803,
+      "isOpen": true
+    },
+    {
+      "symbol": "SBIN.NS",
+      "name": "State Bank of India",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        200
+      ],
+      "entryDate": "2026-06-10",
+      "entryPrice": 1003.25,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1035.0999755859375,
+      "profitPct": 0.03174679849084226,
+      "profitRs": 634.9359698168453,
+      "isOpen": true
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "name": "Maruti Suzuki India Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        13
+      ],
+      "entryDate": "2026-06-12",
+      "entryPrice": 13366,
+      "exitDate": "2026-06-19",
+      "exitPrice": 13395,
+      "profitPct": 0.002169684273529852,
+      "profitRs": 43.393685470597035,
+      "isOpen": true
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        10,
+        13
+      ],
+      "entryDate": "2026-06-15",
+      "entryPrice": 777.3499755859375,
+      "exitDate": "2026-06-19",
+      "exitPrice": 779.7999877929688,
+      "profitPct": 0.003151749255777003,
+      "profitRs": 63.03498511554006,
+      "isOpen": true
+    },
+    {
+      "symbol": "ITC.NS",
+      "name": "ITC Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-06-15",
+      "entryPrice": 287.8999938964844,
+      "exitDate": "2026-06-19",
+      "exitPrice": 292.5,
+      "profitPct": 0.01597779159790318,
+      "profitRs": 319.5558319580636,
+      "isOpen": true
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        13
+      ],
+      "entryDate": "2026-06-15",
+      "entryPrice": 2156.10009765625,
+      "exitDate": "2026-06-19",
+      "exitPrice": 2194.60009765625,
+      "profitPct": 0.01785631383341188,
+      "profitRs": 357.1262766682376,
+      "isOpen": true
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "name": "Bajaj Finance Ltd",
+      "comboType": "3-EMA",
+      "periods": [
+        5,
+        9,
+        10
+      ],
+      "entryDate": "2026-06-15",
+      "entryPrice": 942.2999877929688,
+      "exitDate": "2026-06-19",
+      "exitPrice": 961.7999877929688,
+      "profitPct": 0.020694046750093256,
+      "profitRs": 413.8809350018651,
+      "isOpen": true
+    },
+    {
+      "symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-06-15",
+      "entryPrice": 3134.300048828125,
+      "exitDate": "2026-06-19",
+      "exitPrice": 3074.800048828125,
+      "profitPct": -0.018983504793118416,
+      "profitRs": -379.6700958623683,
+      "isOpen": true
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        9
+      ],
+      "entryDate": "2026-06-16",
+      "entryPrice": 1328.800048828125,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1309.5,
+      "profitPct": -0.014524419114181853,
+      "profitRs": -290.48838228363707,
+      "isOpen": true
+    },
+    {
+      "symbol": "TITAN.NS",
+      "name": "Titan Company Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        13,
+        100
+      ],
+      "entryDate": "2026-06-16",
+      "entryPrice": 4338,
+      "exitDate": "2026-06-19",
+      "exitPrice": 4419.89990234375,
+      "profitPct": 0.018879645537978332,
+      "profitRs": 377.5929107595667,
+      "isOpen": true
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "name": "Bharti Airtel Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        5,
+        50
+      ],
+      "entryDate": "2026-06-18",
+      "entryPrice": 1874.800048828125,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1910.800048828125,
+      "profitPct": 0.019202047718369968,
+      "profitRs": 384.04095436739937,
+      "isOpen": true
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "name": "Sun Pharmaceutical Industries Ltd",
+      "comboType": "2-EMA",
+      "periods": [
+        9,
+        20
+      ],
+      "entryDate": "2026-06-19",
+      "entryPrice": 1838.300048828125,
+      "exitDate": "2026-06-19",
+      "exitPrice": 1838.300048828125,
+      "profitPct": 0,
+      "profitRs": 0,
+      "isOpen": true
+    }
+  ]
+}

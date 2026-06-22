@@ -1,0 +1,122 @@
+[
+  {
+    "symbol": "OLAELEC",
+    "company": "Ola Electric Mobility Ltd.",
+    "score": 0.9217956177890139,
+    "currentPrice": 42.25,
+    "leftPeak": 43.93000030517578,
+    "trough": 22.799999237060547
+  },
+  {
+    "symbol": "ABDL",
+    "company": "Allied Blenders and Distillers Ltd.",
+    "score": 0.7987502941027184,
+    "currentPrice": 631.25,
+    "leftPeak": 670.3499755859375,
+    "trough": 384.1499938964844
+  },
+  {
+    "symbol": "DEEPAKFERT",
+    "company": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+    "score": 0.7739954670779675,
+    "currentPrice": 1563.300048828125,
+    "leftPeak": 1449,
+    "trough": 872.0999755859375
+  },
+  {
+    "symbol": "ONESOURCE",
+    "company": "Onesource Specialty Pharma Ltd.",
+    "score": 0.7634570216005377,
+    "currentPrice": 1608.5999755859375,
+    "leftPeak": 1810.5999755859375,
+    "trough": 1114
+  },
+  {
+    "symbol": "JPPOWER",
+    "company": "Jaiprakash Power Ventures Ltd.",
+    "score": 0.752221641972948,
+    "currentPrice": 18.059999465942383,
+    "leftPeak": 21.639999389648438,
+    "trough": 13.369999885559082
+  },
+  {
+    "symbol": "OLECTRA",
+    "company": "Olectra Greentech Ltd.",
+    "score": 0.7454805041120095,
+    "currentPrice": 1520.300048828125,
+    "leftPeak": 1421.199951171875,
+    "trough": 880.4500122070312
+  },
+  {
+    "symbol": "TITAGARH",
+    "company": "Titagarh Rail Systems Ltd.",
+    "score": 0.7295660110391906,
+    "currentPrice": 922.4500122070312,
+    "leftPeak": 907.5999755859375,
+    "trough": 574.8499755859375
+  },
+  {
+    "symbol": "PREMIERENE",
+    "company": "Premier Energies Ltd.",
+    "score": 0.7097325325355593,
+    "currentPrice": 1079.5999755859375,
+    "leftPeak": 1061.199951171875,
+    "trough": 683.0999755859375
+  },
+  {
+    "symbol": "BLUEJET",
+    "company": "Blue Jet Healthcare Ltd.",
+    "score": 0.7041876676882478,
+    "currentPrice": 512.5999755859375,
+    "leftPeak": 581.4500122070312,
+    "trough": 327.25
+  },
+  {
+    "symbol": "NIACL",
+    "company": "The New India Assurance Company Ltd.",
+    "score": 0.7039119449066483,
+    "currentPrice": 202.30999755859375,
+    "leftPeak": 184.50999450683594,
+    "trough": 117.81999969482422
+  },
+  {
+    "symbol": "ELECON",
+    "company": "Elecon Engineering Co. Ltd.",
+    "score": 0.6966959886363919,
+    "currentPrice": 539.0499877929688,
+    "leftPeak": 545.5499877929688,
+    "trough": 354.75
+  },
+  {
+    "symbol": "ENRIN",
+    "company": "Siemens Energy India Ltd.",
+    "score": 0.6888895440287274,
+    "currentPrice": 3833.89990234375,
+    "leftPeak": 3348.89990234375,
+    "trough": 2125.39990234375
+  },
+  {
+    "symbol": "MOTILALOFS",
+    "company": "Motilal Oswal Financial Services Ltd.",
+    "score": 0.6804055706836425,
+    "currentPrice": 953.4500122070312,
+    "leftPeak": 991.2999877929688,
+    "trough": 628.2000122070312
+  },
+  {
+    "symbol": "NEULANDLAB",
+    "company": "Neuland Laboratories Ltd.",
+    "score": 0.6761258936334035,
+    "currentPrice": 17345,
+    "leftPeak": 17461,
+    "trough": 11555
+  },
+  {
+    "symbol": "GRSE",
+    "company": "Garden Reach Shipbuilders & Engineers Ltd.",
+    "score": 0.6463605009708979,
+    "currentPrice": 2798.300048828125,
+    "leftPeak": 2921.10009765625,
+    "trough": 1972.800048828125
+  }
+]

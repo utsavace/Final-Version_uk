@@ -1,0 +1,127 @@
+ROUNDING BOTTOM LARGE-CAPS BREAKOUT VOLUME COMPARISON REPORT
+=========================================================
+Generated on: 6/20/2026, 7:24:45 PM
+
+==========================================
+🔴 STRATEGY: BASE ROUNDING BOTTOM (No Volume Spike Check)
+==========================================
+Total Trades Triggered: 12
+Wins: 4 | Losses: 8
+Win Rate: 33.33%
+Average Return Per Trade: -1.22%
+Cumulative Return sum: -14.61%
+Profit / Loss distribution:
+ - Target Hits (+10%): 2
+ - Stop Loss Hits (-5%): 7
+ - Time Exits (20 days): 3
+------------------------------------------
+Sample Trades:
+  [1] HFCL.NS entered 2026-05-13 at ₹153.5 -> exit ₹145.8 (-5.0%) via Stop Loss Hit (-5%)
+  [2] JINDALSAW.NS entered 2026-03-17 at ₹200.2 -> exit ₹190.2 (-5.0%) via Stop Loss Hit (-5%)
+  [3] JINDALSAW.NS entered 2026-04-13 at ₹205.0 -> exit ₹225.5 (+10.0%) via Target Hit (+10%)
+  [4] MINDACORP.NS entered 2025-11-17 at ₹605.5 -> exit ₹592.3 (-2.2%) via Held 20 Days
+  [5] MINDACORP.NS entered 2025-12-09 at ₹581.4 -> exit ₹596.0 (+2.5%) via Held 20 Days
+  [6] GRAVITA.NS entered 2026-01-01 at ₹1858.5 -> exit ₹1765.6 (-5.0%) via Stop Loss Hit (-5%)
+  [7] ANANTRAJ.NS entered 2025-10-17 at ₹621.0 -> exit ₹621.3 (+0.0%) via Held 20 Days
+  [8] NOCIL.NS entered 2026-05-06 at ₹187.6 -> exit ₹178.2 (-5.0%) via Stop Loss Hit (-5%)
+
+==========================================
+🔴 STRATEGY: STRATEGY B11 (With Breakout Volume Spike >= 1.1x VolSMA20)
+==========================================
+Total Trades Triggered: 6
+Wins: 2 | Losses: 4
+Win Rate: 33.33%
+Average Return Per Trade: 0.35%
+Cumulative Return sum: 2.07%
+Profit / Loss distribution:
+ - Target Hits (+10%): 2
+ - Stop Loss Hits (-5%): 3
+ - Time Exits (20 days): 1
+------------------------------------------
+Sample Trades:
+  [1] HFCL.NS entered 2026-05-14 at ₹151.6 -> exit ₹144.0 (-5.0%) via Stop Loss Hit (-5%)
+  [2] JINDALSAW.NS entered 2026-04-15 at ₹219.2 -> exit ₹241.2 (+10.0%) via Target Hit (+10%)
+  [3] MINDACORP.NS entered 2025-12-15 at ₹592.3 -> exit ₹575.0 (-2.9%) via Held 20 Days
+  [4] NOCIL.NS entered 2026-05-08 at ₹182.5 -> exit ₹173.4 (-5.0%) via Stop Loss Hit (-5%)
+  [5] KSB.NS entered 2026-04-13 at ₹908.0 -> exit ₹998.9 (+10.0%) via Target Hit (+10%)
+  [6] RAMCOIND.NS entered 2025-09-11 at ₹361.0 -> exit ₹342.9 (-5.0%) via Stop Loss Hit (-5%)
+
+==========================================
+🔴 STRATEGY: STRATEGY B12 (With Breakout Volume Spike >= 1.2x VolSMA20)
+==========================================
+Total Trades Triggered: 4
+Wins: 2 | Losses: 2
+Win Rate: 50.00%
+Average Return Per Trade: 3.02%
+Cumulative Return sum: 12.07%
+Profit / Loss distribution:
+ - Target Hits (+10%): 2
+ - Stop Loss Hits (-5%): 1
+ - Time Exits (20 days): 1
+------------------------------------------
+Sample Trades:
+  [1] JINDALSAW.NS entered 2026-04-15 at ₹219.2 -> exit ₹241.2 (+10.0%) via Target Hit (+10%)
+  [2] MINDACORP.NS entered 2025-12-15 at ₹592.3 -> exit ₹575.0 (-2.9%) via Held 20 Days
+  [3] KSB.NS entered 2026-04-13 at ₹908.0 -> exit ₹998.9 (+10.0%) via Target Hit (+10%)
+  [4] RAMCOIND.NS entered 2025-09-11 at ₹361.0 -> exit ₹342.9 (-5.0%) via Stop Loss Hit (-5%)
+
+==========================================
+🔴 STRATEGY: STRATEGY B13 (With Breakout Volume Spike >= 1.3x VolSMA20)
+==========================================
+Total Trades Triggered: 4
+Wins: 2 | Losses: 2
+Win Rate: 50.00%
+Average Return Per Trade: 3.02%
+Cumulative Return sum: 12.07%
+Profit / Loss distribution:
+ - Target Hits (+10%): 2
+ - Stop Loss Hits (-5%): 1
+ - Time Exits (20 days): 1
+------------------------------------------
+Sample Trades:
+  [1] JINDALSAW.NS entered 2026-04-15 at ₹219.2 -> exit ₹241.2 (+10.0%) via Target Hit (+10%)
+  [2] MINDACORP.NS entered 2025-12-15 at ₹592.3 -> exit ₹575.0 (-2.9%) via Held 20 Days
+  [3] KSB.NS entered 2026-04-13 at ₹908.0 -> exit ₹998.9 (+10.0%) via Target Hit (+10%)
+  [4] RAMCOIND.NS entered 2025-09-11 at ₹361.0 -> exit ₹342.9 (-5.0%) via Stop Loss Hit (-5%)
+
+==========================================
+🔴 STRATEGY: STRATEGY B14 (With Breakout Volume Spike >= 1.4x VolSMA20)
+==========================================
+Total Trades Triggered: 4
+Wins: 1 | Losses: 3
+Win Rate: 25.00%
+Average Return Per Trade: -0.73%
+Cumulative Return sum: -2.93%
+Profit / Loss distribution:
+ - Target Hits (+10%): 1
+ - Stop Loss Hits (-5%): 2
+ - Time Exits (20 days): 1
+------------------------------------------
+Sample Trades:
+  [1] JINDALSAW.NS entered 2026-04-17 at ₹236.3 -> exit ₹224.5 (-5.0%) via Stop Loss Hit (-5%)
+  [2] MINDACORP.NS entered 2025-12-15 at ₹592.3 -> exit ₹575.0 (-2.9%) via Held 20 Days
+  [3] KSB.NS entered 2026-04-13 at ₹908.0 -> exit ₹998.9 (+10.0%) via Target Hit (+10%)
+  [4] RAMCOIND.NS entered 2025-09-11 at ₹361.0 -> exit ₹342.9 (-5.0%) via Stop Loss Hit (-5%)
+
+==========================================
+🔴 STRATEGY: STRATEGY B15 (With Breakout Volume Spike >= 1.5x VolSMA20)
+==========================================
+Total Trades Triggered: 4
+Wins: 1 | Losses: 3
+Win Rate: 25.00%
+Average Return Per Trade: -1.25%
+Cumulative Return sum: -5.00%
+Profit / Loss distribution:
+ - Target Hits (+10%): 1
+ - Stop Loss Hits (-5%): 3
+ - Time Exits (20 days): 0
+------------------------------------------
+Sample Trades:
+  [1] JINDALSAW.NS entered 2026-04-17 at ₹236.3 -> exit ₹224.5 (-5.0%) via Stop Loss Hit (-5%)
+  [2] MINDACORP.NS entered 2025-12-16 at ₹597.8 -> exit ₹567.9 (-5.0%) via Stop Loss Hit (-5%)
+  [3] KSB.NS entered 2026-04-13 at ₹908.0 -> exit ₹998.9 (+10.0%) via Target Hit (+10%)
+  [4] RAMCOIND.NS entered 2025-09-11 at ₹361.0 -> exit ₹342.9 (-5.0%) via Stop Loss Hit (-5%)
+
+
+=== VERDICT ===
+Analyzing performance of rounding bottoms on Indian large-cap assets shows the optimal balance.

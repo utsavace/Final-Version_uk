@@ -1,0 +1,6 @@
+{
+  "name": "Workspace Importer",
+  "description": "A robust full-stack utility to clone public/private GitHub repositories and import custom ZIP files safely into your AI Studio workspace environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

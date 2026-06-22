@@ -1,0 +1,65 @@
+=========================================================================
+🏆 NIFTY 500 - HIGHEST PERFORMING BEST CROSSOVER STRATEGIES (TOP 50 STOCKS)
+=========================================================================
+Evaluated Period: 5 Years (June 20, 2021 - June 20, 2026)
+Entry on Bullish EMA Crossover | Exit on Bearish EMA Crossover (Full compounding, single stock)
+
+01. Symbol: BSE          | Company: BSE Ltd.                       | Best Combo: 50 / 200 EMA | ROI:  3934.6% | B&H ROI:  3923.6% | Alpha: +11.1% | Trades:   2 | WinRate: 100.0%
+02. Symbol: GVT&D        | Company: GE Vernova T&D India Ltd.      | Best Combo: 10 / 50 EMA | ROI:  3426.5% | B&H ROI:  3745.4% | Alpha: -318.9% | Trades:  10 | WinRate: 50.0%
+03. Symbol: TARIL        | Company: Transformers And Rectifiers (I | Best Combo: 30 / 100 EMA | ROI:  2190.3% | B&H ROI:  2218.0% | Alpha: -27.7% | Trades:   4 | WinRate: 50.0%
+04. Symbol: TITAGARH     | Company: Titagarh Rail Systems Ltd.     | Best Combo: 50 / 200 EMA | ROI:  1803.7% | B&H ROI:  1514.1% | Alpha: +289.6% | Trades:   2 | WinRate: 50.0%
+05. Symbol: MAZDOCK      | Company: Mazagoan Dock Shipbuilders Ltd | Best Combo: 50 / 200 EMA | ROI:  1780.2% | B&H ROI:  1923.1% | Alpha: -142.8% | Trades:   1 | WinRate: 100.0%
+06. Symbol: APARINDS     | Company: Apar Industries Ltd.           | Best Combo: 20 / 100 EMA | ROI:  1761.0% | B&H ROI:  3012.2% | Alpha: -1251.2% | Trades:   3 | WinRate: 100.0%
+07. Symbol: ZENTEC       | Company: Zen Technologies Ltd.          | Best Combo: 20 / 50 EMA | ROI:  1741.5% | B&H ROI:  2303.1% | Alpha: -561.6% | Trades:   9 | WinRate: 44.4%
+08. Symbol: POWERINDIA   | Company: Hitachi Energy India Ltd.      | Best Combo: 50 / 200 EMA | ROI:  1519.8% | B&H ROI:  1899.6% | Alpha: -379.8% | Trades:   3 | WinRate: 66.7%
+09. Symbol: KIRLOSENG    | Company: Kirloskar Oil Eng Ltd.         | Best Combo: 20 / 100 EMA | ROI:  1514.6% | B&H ROI:   743.0% | Alpha: +771.6% | Trades:   2 | WinRate: 100.0%
+10. Symbol: PGEL         | Company: PG Electroplast Ltd.           | Best Combo: 20 / 100 EMA | ROI:  1455.6% | B&H ROI:  1254.7% | Alpha: +201.0% | Trades:   3 | WinRate: 66.7%
+11. Symbol: ADANIPOWER   | Company: Adani Power Ltd.               | Best Combo: 20 / 50 EMA | ROI:  1393.8% | B&H ROI:   860.9% | Alpha: +532.9% | Trades:   6 | WinRate: 66.7%
+12. Symbol: HBLENGINE    | Company: HBL Engineering Ltd.           | Best Combo: 20 / 200 EMA | ROI:  1249.6% | B&H ROI:  1690.3% | Alpha: -440.7% | Trades:   3 | WinRate: 100.0%
+13. Symbol: COCHINSHIP   | Company: Cochin Shipyard Ltd.           | Best Combo: 5 / 20 EMA | ROI:  1207.6% | B&H ROI:   608.5% | Alpha: +599.1% | Trades:  24 | WinRate: 33.3%
+14. Symbol: SUZLON       | Company: Suzlon Energy Ltd.             | Best Combo: 10 / 20 EMA | ROI:  1184.0% | B&H ROI:   721.3% | Alpha: +462.7% | Trades:  21 | WinRate: 42.9%
+15. Symbol: JWL          | Company: Jupiter Wagons Ltd.            | Best Combo: 50 / 200 EMA | ROI:  1183.4% | B&H ROI:   784.5% | Alpha: +398.9% | Trades:   1 | WinRate: 100.0%
+16. Symbol: ANANDRATHI   | Company: Anand Rathi Wealth Ltd.        | Best Combo: 50 / 200 EMA | ROI:  1155.7% | B&H ROI:  1180.1% | Alpha: -24.4% | Trades:  13 | WinRate: 100.0%
+17. Symbol: FORCEMOT     | Company: Force Motors Ltd.              | Best Combo: 20 / 100 EMA | ROI:  1142.7% | B&H ROI:  1483.6% | Alpha: -340.9% | Trades:   4 | WinRate: 75.0%
+18. Symbol: NAVA         | Company: Nava Ltd.                      | Best Combo: 50 / 200 EMA | ROI:  1092.4% | B&H ROI:  1092.4% | Alpha: +0.0% | Trades:   1 | WinRate: 100.0%
+19. Symbol: CHENNPETRO   | Company: Chennai Petroleum Corporation  | Best Combo: 30 / 100 EMA | ROI:   989.3% | B&H ROI:   710.8% | Alpha: +278.5% | Trades:   4 | WinRate: 75.0%
+20. Symbol: RVNL         | Company: Rail Vikas Nigam Ltd.          | Best Combo: 50 / 100 EMA | ROI:   962.9% | B&H ROI:   657.7% | Alpha: +305.2% | Trades:   3 | WinRate: 33.3%
+21. Symbol: JBMA         | Company: JBM Auto Ltd.                  | Best Combo: 5 / 20 EMA | ROI:   884.1% | B&H ROI:   752.7% | Alpha: +131.4% | Trades:  29 | WinRate: 51.7%
+22. Symbol: GRAVITA      | Company: Gravita India Ltd.             | Best Combo: 50 / 200 EMA | ROI:   833.4% | B&H ROI:  1238.7% | Alpha: -405.3% | Trades:   3 | WinRate: 33.3%
+23. Symbol: CEMPRO       | Company: Cemindia Projects Ltd.         | Best Combo: 20 / 200 EMA | ROI:   802.4% | B&H ROI:  1396.7% | Alpha: -594.4% | Trades:   5 | WinRate: 60.0%
+24. Symbol: OLECTRA      | Company: Olectra Greentech Ltd.         | Best Combo: 20 / 50 EMA | ROI:   788.4% | B&H ROI:   689.8% | Alpha: +98.6% | Trades:  12 | WinRate: 41.7%
+25. Symbol: CGPOWER      | Company: CG Power and Industrial Soluti | Best Combo: 50 / 200 EMA | ROI:   788.0% | B&H ROI:  1110.7% | Alpha: -322.7% | Trades:   3 | WinRate: 66.7%
+26. Symbol: WOCKPHARMA   | Company: Wockhardt Ltd.                 | Best Combo: 30 / 100 EMA | ROI:   779.3% | B&H ROI:   263.6% | Alpha: +515.7% | Trades:   3 | WinRate: 100.0%
+27. Symbol: BLS          | Company: BLS International Services Ltd | Best Combo: 20 / 200 EMA | ROI:   774.7% | B&H ROI:   691.3% | Alpha: +83.4% | Trades:   3 | WinRate: 33.3%
+28. Symbol: BEL          | Company: Bharat Electronics Ltd.        | Best Combo: 50 / 200 EMA | ROI:   758.4% | B&H ROI:   758.4% | Alpha: +0.0% | Trades:   1 | WinRate: 100.0%
+29. Symbol: DATAPATTNS   | Company: Data Patterns (India) Ltd.     | Best Combo: 10 / 20 EMA | ROI:   753.5% | B&H ROI:   538.7% | Alpha: +214.8% | Trades:  19 | WinRate: 52.6%
+30. Symbol: KEI          | Company: KEI Industries Ltd.            | Best Combo: 20 / 200 EMA | ROI:   750.9% | B&H ROI:   715.7% | Alpha: +35.2% | Trades:   2 | WinRate: 100.0%
+31. Symbol: JINDALSAW    | Company: Jindal Saw Ltd.                | Best Combo: 50 / 100 EMA | ROI:   741.6% | B&H ROI:   383.6% | Alpha: +358.1% | Trades:   2 | WinRate: 100.0%
+32. Symbol: GABRIEL      | Company: Gabriel India Ltd.             | Best Combo: 10 / 20 EMA | ROI:   739.7% | B&H ROI:   908.3% | Alpha: -168.6% | Trades:  20 | WinRate: 50.0%
+33. Symbol: NEULANDLAB   | Company: Neuland Laboratories Ltd.      | Best Combo: 50 / 200 EMA | ROI:   733.1% | B&H ROI:   746.0% | Alpha: -12.9% | Trades:   3 | WinRate: 66.7%
+34. Symbol: GALLANTT     | Company: Gallantt Ispat Ltd.            | Best Combo: 50 / 200 EMA | ROI:   712.7% | B&H ROI:   985.8% | Alpha: -273.1% | Trades:   3 | WinRate: 33.3%
+35. Symbol: BHEL         | Company: Bharat Heavy Electricals Ltd.  | Best Combo: 20 / 50 EMA | ROI:   711.7% | B&H ROI:   511.6% | Alpha: +200.1% | Trades:   6 | WinRate: 83.3%
+36. Symbol: GRSE         | Company: Garden Reach Shipbuilders & En | Best Combo: 50 / 100 EMA | ROI:   693.2% | B&H ROI:  1286.0% | Alpha: -592.7% | Trades:   5 | WinRate: 60.0%
+37. Symbol: USHAMART     | Company: Usha Martin Ltd.               | Best Combo: 20 / 200 EMA | ROI:   692.6% | B&H ROI:   803.3% | Alpha: -110.8% | Trades:   3 | WinRate: 100.0%
+38. Symbol: SOLARINDS    | Company: Solar Industries India Ltd.    | Best Combo: 20 / 200 EMA | ROI:   686.6% | B&H ROI:  1048.5% | Alpha: -362.0% | Trades:   7 | WinRate: 57.1%
+39. Symbol: MCX          | Company: Multi Commodity Exchange of In | Best Combo: 50 / 200 EMA | ROI:   676.6% | B&H ROI:   839.4% | Alpha: -162.8% | Trades:   3 | WinRate: 33.3%
+40. Symbol: HSCL         | Company: Himadri Speciality Chemical Lt | Best Combo: 5 / 20 EMA | ROI:   648.6% | B&H ROI:  1062.0% | Alpha: -413.4% | Trades:  34 | WinRate: 29.4%
+41. Symbol: SARDAEN      | Company: Sarda Energy and Minerals Ltd. | Best Combo: 50 / 200 EMA | ROI:   636.5% | B&H ROI:   709.5% | Alpha: -73.0% | Trades:   2 | WinRate: 100.0%
+42. Symbol: WELCORP      | Company: Welspun Corp Ltd.              | Best Combo: 20 / 200 EMA | ROI:   626.0% | B&H ROI:   888.1% | Alpha: -262.1% | Trades:   4 | WinRate: 75.0%
+43. Symbol: HAL          | Company: Hindustan Aeronautics Ltd.     | Best Combo: 50 / 200 EMA | ROI:   617.9% | B&H ROI:   775.0% | Alpha: -157.1% | Trades:   2 | WinRate: 50.0%
+44. Symbol: IFCI         | Company: IFCI Ltd.                      | Best Combo: 10 / 20 EMA | ROI:   612.2% | B&H ROI:   539.8% | Alpha: +72.4% | Trades:  27 | WinRate: 40.7%
+45. Symbol: CUMMINSIND   | Company: Cummins India Ltd.             | Best Combo: 20 / 200 EMA | ROI:   574.3% | B&H ROI:   611.0% | Alpha: -36.7% | Trades:   2 | WinRate: 100.0%
+46. Symbol: GMDCLTD      | Company: Gujarat Mineral Development Co | Best Combo: 50 / 200 EMA | ROI:   556.7% | B&H ROI:   725.5% | Alpha: -168.8% | Trades:   3 | WinRate: 100.0%
+47. Symbol: CHOICEIN     | Company: Choice International Ltd.      | Best Combo: 50 / 100 EMA | ROI:   554.4% | B&H ROI:   864.1% | Alpha: -309.8% | Trades:   1 | WinRate: 100.0%
+48. Symbol: ANANTRAJ     | Company: Anant Raj Ltd.                 | Best Combo: 20 / 100 EMA | ROI:   535.0% | B&H ROI:   793.0% | Alpha: -258.0% | Trades:   4 | WinRate: 25.0%
+49. Symbol: INOXWIND     | Company: Inox Wind Ltd.                 | Best Combo: 5 / 20 EMA | ROI:   521.7% | B&H ROI:   322.7% | Alpha: +199.0% | Trades:  32 | WinRate: 31.3%
+50. Symbol: ELECON       | Company: Elecon Engineering Co. Ltd.    | Best Combo: 50 / 200 EMA | ROI:   515.4% | B&H ROI:   682.4% | Alpha: -166.9% | Trades:   3 | WinRate: 66.7%
+
+=========================================================================
+📊 GLOBAL NIFTY 500 CROSSOVER OPTIMIZATION INSIGHTS Summary
+=========================================================================
+- Total valid active stocks backtested: 494
+- Average ROI of each stock's customized best crossover strategy: 212.33%
+- Average ROI of Buy and Hold over the same 5-year period: 214.88%
+- Number of stocks where customized crossover beat Buy & Hold: 262 (53.0%)
+=========================================================================
